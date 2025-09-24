@@ -1,7 +1,7 @@
 services:
 
   db:
-    image: mysql
+    image: mysql:8.0
     volumes:
       - ./db_data:/var/lib/mysql
     ports:
